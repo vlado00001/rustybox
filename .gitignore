@@ -1,0 +1,3 @@
+*.so
+*.zip
+test_artifacts/*/outputs/
